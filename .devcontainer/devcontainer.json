@@ -7,5 +7,6 @@
   "features": {
     "ghcr.io/devcontainers/features/docker-in-docker:4": {}
   },
+  "runArgs": ["--memory=6g", "--memory-swap=6g", "--cpus=8"],
   "postCreateCommand": "scripts/setup"
 }
